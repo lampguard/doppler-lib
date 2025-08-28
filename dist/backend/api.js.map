@@ -1,1 +1,1 @@
-{"version":3,"file":"api.js","sourceRoot":"","sources":["../../src/backend/api.ts"],"names":[],"mappings":""}
+{"version":3,"file":"api.js","sourceRoot":"","sources":["../../src/backend/api.ts"],"names":[],"mappings":";;AAqBS,4CAAgB;AAXxB,CAAC;AAEF,SAAS,gBAAgB;IACvB,MAAM,aAAa,GAAyB;QAC1C,UAAU,EAAE,GAAG;QACf,mBAAmB,EAAE,MAAM;QAC3B,aAAa,EAAE,GAAG;KACnB,CAAC;IACF,OAAO,aAAa,CAAC;AACvB,CAAC"}
